@@ -1,0 +1,105 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Nixie+One&family=Playwrite+GB+J+Guides:ital@0;1&family=Playwrite+IN+Guides&family=Playwrite+NZ+Basic+Guides&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Nixie+One&family=Playwrite+GB+J+Guides:ital@0;1&family=Playwrite+IN+Guides&family=Playwrite+NZ+Basic+Guides&family=Shadows+Into+Light&display=swap');
+
+body{
+    background-color: rgb(253, 253, 253);
+    display: flex;
+    justify-content: center;
+    font-family: "Caveat";
+}
+
+.title{
+    font-size: 100px;
+    color: rgb(41, 39, 40);
+    font-weight: bold;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+}
+
+
+
+.main-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.to-do-list-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    
+
+}
+.single-task-container{
+    height: 40px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+    /* border: 1px solid rgb(172, 172, 172);
+    border-radius: 10px;
+    box-shadow: 10px 10px 20px #bebebe, -10px -10px 20px #ffffff;  */
+}
+
+.task-name{
+    width: 210px;
+    overflow-wrap: break-word; 
+    word-wrap: break-word;
+}
+
+.task-deadline{
+    width: 180px;
+    margin-left: 50px;;
+
+}
+
+.button-container{
+    width: 350px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 6px;
+    
+    
+}
+
+button{
+    height: 30px;
+    font-family:  "Nixie One";
+    font-weight: bold;
+    background-color: rgb(216, 214, 214);
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover{
+    background-color: rgb(236, 236, 236);
+    cursor: pointer;
+}
+
+input{
+    border-radius: 5px;
+
+}
+input:hover{
+    cursor: pointer;
+}
+
+.to-do-form{
+    font-family: "Nixie One";
+    width: 800px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.sort-button{
+
+}
